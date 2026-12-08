@@ -1,114 +1,15 @@
-<div align="center">
-  <h1>Hi there, I'm Kerwin Zhang 👋</h1>
-  <p><strong>🚗 Autonomous Driving & Robotics Engineer</strong></p>
-  <p><em>Perception · Localization · Path Planning · Real-time Systems</em></p>
+# Kerwin Zhang
 
-  <p>
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2334F7&center=true&vCenter=true&width=600&lines=Building+Autonomous+Driving+Systems;Focus+on+LiDAR+Perception+%26+Localization;ROS+2+%C2%B7+Modern+C%2B%2B+%C2%B7+CUDA+Acceleration;From+Algorithms+to+Real-world+Robots" alt="Typing SVG" />
-    </a>
-  </p>
+我做机器人与无人驾驶系统，主要用 C++、Python 和 ROS 2。曾参与湖北汽车工业学院 HUAT FSAC 无人赛车项目，关注 LiDAR 点云处理、规划控制，以及如何用离线回放和仿真复现问题。
 
-  <p>
-    <a href="https://github.com/zhangjszs"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://blog.csdn.net/zcw_jszs"><img src="https://img.shields.io/badge/CSDN-Blog-C92027?style=flat-square&logo=csdn&logoColor=white" alt="CSDN" /></a>
-    <a href="https://www.cnblogs.com/jszs0013/"><img src="https://img.shields.io/badge/CNBlogs-Portfolio-1E90FF?style=flat-square" alt="CNBlogs" /></a>
-    <a href="mailto:zhangjszs@foxmail.com"><img src="https://img.shields.io/badge/Email-zhangjszs%40foxmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
-</div>
+I work on robotics and autonomous driving, with a focus on LiDAR, ROS 2 integration, and reproducible testing.
 
----
+[个人主页](https://zhangjszs.github.io/) · [技术笔记](https://zhangjszs.github.io/blog/) · [邮件联系](mailto:zhangjszs@foxmail.com)
 
-## 👨‍💻 About Me
+## 代表项目 · Selected projects
 
-Computer Science graduate focused on **Autonomous Driving and Robotics** — turning perception, localization, and planning algorithms into **reliable, real-time systems** on actual vehicles and robots.
+- **[ROS2-LTS-Final](https://github.com/zhangjszs/ROS2-LTS-Final)**：无人赛车 ROS 2 工作区，包含锥桶感知、规划控制、闭环仿真与离线评测。
+- **[PhysVis](https://github.com/zhangjszs/physical-modelvis)**：交互式物理实验平台。求解与渲染分离，可在 2D / 3D 视图和图表中查看同一时刻的实验数据。[在线体验 ↗](https://zhangjszs.github.io/physical-modelvis/)
+- **[Kerwin Lab OS](https://github.com/zhangjszs/kerwin-lab-os)**：Ubuntu 风格的浏览器工作台，集中体验工程演示和工具。[打开工作台 ↗](https://zhangjszs.github.io/kerwin-lab-os/)
 
-| | |
-| :--- | :--- |
-| 🎓 **Education** | B.Eng. in Computer Science, **Hubei University of Automotive Technology (HUAT)** |
-| 🏎️ **Racing** | Former Core Member of **[HUAT FSAC Team](https://github.com/HUAT-FSAC)** (Formula Student Autonomous China) |
-| 🎯 **Focus** | LiDAR Perception · Multi-Sensor Fusion Localization · Path Planning |
-| ⚡ **Engineering** | Modern C++ (C++20) · ROS / ROS 2 (Noetic & Jazzy) · CUDA · Real-time Optimization |
-| 📫 **Contact** | [zhangjszs@foxmail.com](mailto:zhangjszs@foxmail.com) |
-
----
-
-## 🔬 What I Build
-
-```text
-Autonomous Driving
-       │
-       ├── Perception
-       │     ├── LiDAR Preprocessing
-       │     ├── Ground Segmentation (RANSAC / Region-wise)
-       │     └── Object & Cone Detection (Clustering)
-       │
-       ├── Localization
-       │     ├── EKF Sensor Fusion
-       │     └── Map Matching (KD-tree)
-       │
-       ├── Planning & Control
-       │     ├── Path Planning
-       │     └── Trajectory Generation & Vehicle Control
-       │
-       └── Systems & Engineering
-             ├── ROS 2 (Jazzy) & ROS 1 (Noetic)
-             ├── CUDA & Real-time Optimization
-             └── Profiling & Reproducible Experiments
-```
-
-**Highlights**
-
-- 🚗 **Autonomous Racing Pipeline** — Full-stack integration across `Perception → Localization → Planning → Control`
-- 🌍 **LiDAR Ground Segmentation** — RANSAC plane fitting, region-wise modeling, and robustness in cluttered environments
-- 🟠 **Cone Detection & Clustering** — Euclidean clustering, shape/size spatial validation, and false-positive suppression
-- 🧭 **Localization & State Estimation** — EKF multi-sensor fusion, KD-tree map matching, and high-speed pose stability
-- 🧪 **Engineering & Tooling** — ROS 1 / ROS 2 architecture, profiling, and reproducible experiments with `rosbag`
-
----
-
-## 🛠️ Tech Stack
-
-**Languages & Core Libraries**
-
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++20" />
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12" />
-  <img src="https://img.shields.io/badge/CUDA-NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
-</p>
-
-**Robotics, AI & Infrastructure**
-
-<p>
-  <img src="https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2 Jazzy" />
-  <img src="https://img.shields.io/badge/ROS-Noetic-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS Noetic" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Ubuntu-22.04%20LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu 22.04" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <table>
-    <tr>
-      <td><img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=zhangjszs&theme=tokyonight&hide_border=true" alt="Streak" /></td>
-      <td><img height="170" src="https://github-readme-stats-one-bice.vercel.app/api?username=zhangjszs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" /></td>
-      <td><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zhangjszs&theme=tokyonight" alt="Languages" /></td>
-    </tr>
-  </table>
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zhangjszs&theme=tokyonight" width="100%" alt="GitHub Profile Details" />
-</div>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-  <br/>
-  <sub>Building systems, learning deeply, and turning ideas into robots.</sub>
-</p>
+大学课程实验和源码另存于 **[HUAT Labwork](https://github.com/zhangjszs/HUAT-kerwin-labwork)**，也可以从 [Win7 机房 ↗](https://huat-kerwin-labwork.pages.dev/) 进入。
